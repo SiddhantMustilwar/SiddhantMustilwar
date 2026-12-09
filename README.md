@@ -1,4 +1,4 @@
-# Hi there, I'm Siddhant Mustilwar 👋
+# Hi there, I'm Siddhant Mustilwar 
 
 ### AI & Data Science Student | Java Developer | Machine Learning Enthusiast
 
